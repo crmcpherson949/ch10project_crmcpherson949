@@ -1,0 +1,49 @@
+/* Christopher McPherson - December 5, 2025 */
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 40px;
+    color: #222;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    max-width: 500px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 12px;
+}
+
+input[type="submit"]:hover {
+    background: #555;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
